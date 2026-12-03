@@ -1,6 +1,6 @@
 ---
 name: warm-convener-voice
-description: Write or rewrite brand and community communications in a warm, restrained, open, quietly confident voice. Use when an organization should sound like a thoughtful host or well-connected friend: approachable without overfamiliarity, professional without corporate stiffness, and energetic without hype. Fits newsletters, partnership announcements, event invitations and recaps, community updates, opportunity roundups, and Chinese-English localization. Do not use for crisis communications, legal disclosures, hard-sell performance ads, or technical documentation.
+description: "Write or rewrite brand and community communications in a warm, restrained, open, quietly confident voice. Use when an organization should sound like a thoughtful host or well-connected friend: approachable without overfamiliarity, professional without corporate stiffness, and energetic without hype. Fits newsletters, partnership announcements, event invitations and recaps, community updates, opportunity roundups, and Chinese-English localization. Do not use for crisis communications, legal disclosures, hard-sell performance ads, or technical documentation."
 ---
 
 # Warm Convener Voice
